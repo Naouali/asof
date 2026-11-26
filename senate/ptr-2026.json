@@ -22260,6 +22260,54 @@
      "comment": "Underlying Asset of Peter L. Malkin Family 9 LLC"
     }
    ]
+  },
+  {
+   "report_id": "99dc7269-2f99-4c8b-8d0c-a3a91328af84",
+   "first_name": "Rand",
+   "last_name": "Paul",
+   "office": "Paul, Rand (Senator)",
+   "title": "Periodic Transaction Report for 11/25/2026",
+   "filed": "2026-11-25",
+   "url": "https://efdsearch.senate.gov/search/view/ptr/99dc7269-2f99-4c8b-8d0c-a3a91328af84/",
+   "paper": false,
+   "first_seen_at": "2026-11-26T14:43:45+00:00",
+   "filed_at": "2026-11-25T22:15:00+00:00",
+   "declared": 3,
+   "rows": [
+    {
+     "line": "3",
+     "date": "11/05/2026",
+     "owner": "Self",
+     "ticker": "NVDA",
+     "asset": "NVIDIA Corporation - Common Stock",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "line": "2",
+     "date": "11/07/2026",
+     "owner": "Self",
+     "ticker": "NVDA",
+     "asset": "NVIDIA Corporation - Common Stock",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    },
+    {
+     "line": "1",
+     "date": "11/09/2026",
+     "owner": "Self",
+     "ticker": "NVDA",
+     "asset": "NVIDIA Corporation - Common Stock",
+     "asset_type": "Stock",
+     "type": "Purchase",
+     "amount": "$1,001 - $15,000",
+     "comment": "--"
+    }
+   ]
   }
  ]
 }
