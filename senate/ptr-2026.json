@@ -22555,6 +22555,98 @@
      "comment": "--"
     }
    ]
+  },
+  {
+   "report_id": "5bd12135-e879-4644-b658-8b2732c1ea80",
+   "first_name": "Rick",
+   "last_name": "Scott",
+   "office": "Scott, Rick (Senator)",
+   "title": "Periodic Transaction Report for 12/09/2026",
+   "filed": "2026-12-09",
+   "url": "https://efdsearch.senate.gov/search/view/ptr/5bd12135-e879-4644-b658-8b2732c1ea80/",
+   "paper": false,
+   "first_seen_at": "2026-12-10T20:35:55+00:00",
+   "filed_at": "2026-12-09T23:39:00+00:00",
+   "declared": 7,
+   "rows": [
+    {
+     "line": "7",
+     "date": "11/13/2026",
+     "owner": "Spouse",
+     "ticker": "--",
+     "asset": "King County Washington Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2043-01-01",
+     "asset_type": "Municipal Security",
+     "type": "Sale (Full)",
+     "amount": "$250,001 - $500,000",
+     "comment": "--"
+    },
+    {
+     "line": "6",
+     "date": "11/10/2026",
+     "owner": "Self",
+     "ticker": "--",
+     "asset": "Texas Water Dev Brd Revenue Bond Rate/Coupon: 5.0% Matures: 2031-10-15",
+     "asset_type": "Municipal Security",
+     "type": "Sale (Full)",
+     "amount": "$100,001 - $250,000",
+     "comment": "--"
+    },
+    {
+     "line": "5",
+     "date": "11/10/2026",
+     "owner": "Self",
+     "ticker": "--",
+     "asset": "Charleston SC Waterworks & Sewer Revenue Bond Rate/Coupon: 5.0% Matures: 2049-01-01",
+     "asset_type": "Municipal Security",
+     "type": "Purchase",
+     "amount": "$100,001 - $250,000",
+     "comment": "--"
+    },
+    {
+     "line": "4",
+     "date": "11/12/2026",
+     "owner": "Self",
+     "ticker": "--",
+     "asset": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+     "asset_type": "Municipal Security",
+     "type": "Purchase",
+     "amount": "$100,001 - $250,000",
+     "comment": "--"
+    },
+    {
+     "line": "3",
+     "date": "11/12/2026",
+     "owner": "Spouse",
+     "ticker": "--",
+     "asset": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+     "asset_type": "Municipal Security",
+     "type": "Purchase",
+     "amount": "$100,001 - $250,000",
+     "comment": "--"
+    },
+    {
+     "line": "2",
+     "date": "11/12/2026",
+     "owner": "Self",
+     "ticker": "--",
+     "asset": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+     "asset_type": "Municipal Security",
+     "type": "Purchase",
+     "amount": "$500,001 - $1,000,000",
+     "comment": "--"
+    },
+    {
+     "line": "1",
+     "date": "11/12/2026",
+     "owner": "Spouse",
+     "ticker": "--",
+     "asset": "Metropolitan Atlanta Rapid Transit Auth Revenue Bond Rate/Coupon: 5.25% Matures: 2051-07-01",
+     "asset_type": "Municipal Security",
+     "type": "Purchase",
+     "amount": "$250,001 - $500,000",
+     "comment": "--"
+    }
+   ]
   }
  ]
 }
